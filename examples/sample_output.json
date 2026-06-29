@@ -1,0 +1,34 @@
+[
+  {
+    "app_id": "284882215",
+    "bundle_id": "com.facebook.Facebook",
+    "name": "Facebook",
+    "version": "564.0.0",
+    "release_date": "2026-06-02T04:57:39Z",
+    "release_notes": "Our teams have solved many crashes, fixed issues you’ve reported and made the app faster.",
+    "first_release_date": "2019-02-05T08:00:00Z",
+    "price": 0,
+    "currency": "USD",
+    "formatted_price": "Free",
+    "rating": 4.52263,
+    "rating_count": 26663595,
+    "rating_current_version": 4.52263,
+    "rating_count_current_version": 26663595,
+    "developer": "Meta Platforms, Inc.",
+    "seller_name": "Meta Platforms, Inc.",
+    "primary_genre": "Social Networking",
+    "genres": [
+      "Social Networking"
+    ],
+    "description": "Where real people propel your curiosity. Whether you’re thrifting gear, showing reels to that group who gets it, or sharing laughs over fun images reimagined by AI, Facebook helps you make things happen like no other social network.\n\nExplore and expand your interests: \n* Shop Marketplace for hidden gems and take your hobbies to the next level\n* Personalize your Feed to see more of what you like, less of what you don’t\n* Ask Meta AI for information and get answers instantly\n* Drive into reels that reflect the things you're interested in\n* Search Facebook on any topic and get more interactive results\n\nConnect with people and communities:\n* Join groups to learn tips from real people who’ve been there, done that\n* Get inspired by creators, or catch up with Friends\n* Add new Friends to your world, but also decide how closely to keep up with them\n* Privately message relatable posts that only your BFF will get or that reels trend everyone’s talking about\n\nShare your world:\n* Use generative AI to create custom stickers and images to delight friends\n* Customize your profile to choose how you show up and who sees your posts\n* Effortlessly create reels from trending templates, or showcase your creativity with a full suite of editing tools\n* Capture moments on the fly with stories\n\nSome features may not be available in your country or region. \n\nTerms & Policies: https://www.facebook.com/policies_center\nPrivacy Policy: https://www.facebook.com/privacy\n\nLearn how we're working to help keep our communities safe across Meta technologies at the Meta Safety Center: https://about.meta.com/actions/safety",
+    "content_rating": "12+",
+    "minimum_os_version": "15.1",
+    "file_size_bytes": 436348928,
+    "store_url": "https://apps.apple.com/us/app/facebook/id284882215?uo=4",
+    "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/f6/e9/3bf6e9f2-c756-8ab4-f1f5-0dfac3836636/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "country": "us",
+    "scraped_at": "2026-06-06T13:51:33Z",
+    "parse_confidence": 1,
+    "warnings": []
+  }
+]
